@@ -1,4 +1,4 @@
-For the backend, u can find the dependencies in the package.json file. For the frontend, frontend/package.json. Make sure 
+For the backend, u can find the dependencies in the package.json file. For the frontend, frontend/package.json. Make sure u review and update this page when u are about to introduce a new dependency in the project. Please refrain from not adding a dependency with similar functions.
 
 ### Backend Dependencies
 
